@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Archived session cleaner",
+    "description": "Adds an Archived cleanup entry to the left sidebar. It lists archived conversations only, asks for confirmation, and permanently deletes the selected conversation's session folder and every file inside it. Deletion cannot be undone. The native Archive action is unchanged, and the local Harness owner must confirm each deletion."
+  }
+}
